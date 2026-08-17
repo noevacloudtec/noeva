@@ -1,0 +1,21 @@
+{
+  "version": "v1.0.0",
+  "title": {
+    "en": "A New Noeva Experience",
+    "zh-SG": "Noeva 全新体验",
+    "zh-TW": "Noeva 全新體驗",
+    "ja-JP": "Noeva、新たな体験へ",
+    "ko-KR": "새로워진 Noeva를 만나보세요"
+  },
+  "content": {
+    "en": "A new Noeva experience is here.\n\nFaster. Smarter. More reliable.\n\nThis release brings comprehensive improvements across performance, connectivity, system stability, and runtime efficiency—creating a smoother and more dependable experience across supported platforms.\n\nWhat's new:\n⚡ Faster response and lower latency\n🧠 Smarter adaptive optimization\n🛰 More stable and reliable connectivity\n🔒 Enhanced security and system integrity\n🚀 Improved stability for long-running sessions\n\nUpdate now and experience the latest Noeva.\n\nBuilt for what’s next.\nConnected for what matters.\n\n— Noeva Team",
+    "zh-SG": "全新的 Noeva，现已到来。\n\n更快，更智能，更可靠。\n\n本次更新围绕性能、连接能力、系统稳定性与运行效率进行了全面优化，为各支持平台带来更加流畅、稳定且可靠的使用体验。\n\n本次更新亮点：\n⚡ 更快的响应速度与更低的运行延迟\n🧠 更智能的环境适应与自动优化\n🛰 更稳定、更可靠的连接体验\n🔒 更完善的安全防护与系统完整性\n🚀 更出色的长时间运行稳定性\n\n立即更新，体验全新的 Noeva。\n\n为下一程而生，\n让每一次连接更有价值。\n\n—— Noeva Team",
+    "zh-TW": "全新的 Noeva，現已到來。\n\n更快、更智慧、更可靠。\n\n本次更新針對效能、連線能力、系統穩定性與運行效率進行全面優化，為各支援平台帶來更流暢、穩定且可靠的使用體驗。\n\n本次更新亮點：\n⚡ 更快的反應速度與更低的運行延遲\n🧠 更智慧的環境適應與自動最佳化\n🛰 更穩定、更可靠的連線體驗\n🔒 更完善的安全防護與系統完整性\n🚀 更出色的長時間運行穩定性\n\n立即更新，體驗全新的 Noeva。\n\n為下一程而生，\n讓每一次連結更有價值。\n\n—— Noeva Team",
+    "ja-JP": "新しい Noeva が登場しました。\n\nより速く、よりスマートに、そしてより信頼できる体験へ。\n\n今回のアップデートでは、パフォーマンス、接続性、システムの安定性、実行効率を総合的に改善し、対応する各プラットフォームでよりスムーズで安定した体験を提供します。\n\n主なアップデート：\n⚡ より高速なレスポンスと低遅延\n🧠 よりスマートな環境適応と自動最適化\n🛰 より安定した信頼性の高い接続\n🔒 セキュリティとシステム整合性の強化\n🚀 長時間稼働時の安定性を向上\n\n今すぐアップデートして、新しい Noeva を体験してください。\n\n次の時代のために。\n大切なものを、もっと確かにつなぐ。\n\n— Noeva Team",
+    "ko-KR": "새로운 Noeva를 만나보세요.\n\n더 빠르게, 더 스마트하게, 더 안정적으로.\n\n이번 업데이트에서는 성능, 연결성, 시스템 안정성 및 실행 효율을 전반적으로 개선하여 지원되는 모든 플랫폼에서 더욱 부드럽고 안정적인 경험을 제공합니다.\n\n주요 업데이트:\n⚡ 더 빠른 응답 속도와 낮은 지연 시간\n🧠 더욱 스마트한 환경 적응 및 자동 최적화\n🛰 더욱 안정적이고 신뢰할 수 있는 연결\n🔒 강화된 보안 및 시스템 무결성\n🚀 장시간 실행 환경에서 향상된 안정성\n\n지금 업데이트하고 새로운 Noeva를 경험해 보세요.\n\n다음을 위해 설계하고,\n중요한 모든 순간을 연결합니다.\n\n— Noeva Team"
+  },
+  "WindownloadUrl": "https://github.com/noevacloudtec/noeva/releases/",
+  "MacdownloadUrl": "https://github.com/noevacloudtec/noeva/releases/",
+  "Mac86downloadUrl": "https://github.com/noevacloudtec/noeva/releases/",
+  "mandatory": false
+}
